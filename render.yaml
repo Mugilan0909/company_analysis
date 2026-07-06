@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: company-analysis-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: GROQ_API
+        sync: false
+      - key: COMPANIES_HOUSE_KEY
+        sync: false
+      - key: SERPER_KEY
+        sync: false
+      - key: JINA_KEY
+        sync: false
+      - key: API_KEY
+        sync: false

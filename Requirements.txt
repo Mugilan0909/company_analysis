@@ -1,0 +1,10 @@
+python-dotenv
+groq
+ipykernel
+requests
+pydantic
+langgraph
+pandas
+bs4
+fastapi
+uvicorn[standard]
